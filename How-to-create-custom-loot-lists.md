@@ -1,4 +1,7 @@
-# To create custom loot for anything BESIDES static loot containers
+# Create custom loot
+
+## For AI only
+This means, the loot will not spawn in loot containers, only in bandits, loners, traders, etc.
 Create your mission, add this at the end of the init.sqf of your mission:
 
     waitUntil {!isNil "rvg_gearlist"};
@@ -24,16 +27,32 @@ Add this to the previous script
 
 and you'll find all the quivers for your bow then. (The first one is "precision" arrows, the second one is broadhead arrows, the third one is "Rambo style" with explosives heads.)
  
-* **rvg_mainweapons**  means standard weapons
-* **rvg_weapons** for military grade weapons
-* **rvg_lmg**  for machine guns
-* **rvg_items** are standard items you'll find on Bandits bodies
-* **rvg_uniqueItems** are items rarest to find (like tools boxes, geiger counter etc...) 
-* **rvg_uniformes_lv1** for standard uniform, lv2 for military uniforms, lv3 for radiation protective suits
-* **rvg_weaponsItems** for all weapons lights, sights, silencers and any attached weapon accessories
+### Loot array names
+#### Gear:
+* `rvg_uniforms_lv1`
+* `rvg_uniforms_lv0`
+* `rvg_vests`
+* `rvg_headGears`
+* `rvg_goggles`
+* `rvg_backpacks`
+* `rvg_gasmasks`
+* `rvg_items`
+* `rvg_uniqueItems`
+
+#### Vanilla weapons (disabled when using modded weapons):
+* `rvg_weaponsA3`
+* `rvg_LMGA3`
+#### Modded weapons:
+* `rvg_weapons`
+* `rvg_LMG`
+
+#### Misc:
+* `rvg_WeaponItems` - attachments like scopes, silencers, bipods
+* `rvg_WeaponLights` - flashlights, laser etc.
  
 This script will only modify the GEARLIST and allow you to find added stuff on bandits, renagades and survivors, not into loot containers:
 
+### Example from "ROADS" mod
 This is the script added in the ROADS init for example:
 
     waitUntil {!isNil "rvg_gearlist"};
