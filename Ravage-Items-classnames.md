@@ -1,7 +1,7 @@
 # Ravage Custom Items
 ## Classnames
 
-            "rvg_plasticBottleEmpty",
+    "rvg_plasticBottleEmpty",
     "rvg_canteenEmpty",
     "rvg_canOpener",
     "rvg_plasticBottle",
