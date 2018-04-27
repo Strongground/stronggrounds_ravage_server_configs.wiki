@@ -29,8 +29,8 @@ and you'll find all the quivers for your bow then. (The first one is "precision"
  
 ### Loot array names
 #### Gear:
-* `rvg_uniforms_lv1`
-* `rvg_uniforms_lv0`
+* `rvg_uniforms_lv1` // Military-grade uniforms
+* `rvg_uniforms_lv0` // Clothing and guerilla clothes
 * `rvg_vests`
 * `rvg_headGears`
 * `rvg_goggles`
