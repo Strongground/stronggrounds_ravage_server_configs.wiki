@@ -9,4 +9,5 @@ Welcome to the stronggrounds_ravage_server_configs wiki!
 
 ## General Scripts'n Stuff
 [Custom script for loot placement](https://github.com/Strongground/stronggrounds_ravage_server_configs/wiki/Non-Ravage-custom-script-for-loot-placement)
+
 [Persistent Saving Loading of player variables](https://github.com/Strongground/stronggrounds_ravage_server_configs/wiki/Persistent-Saving-Loading-of-player-variables)
