@@ -60,3 +60,82 @@
         };
     };
     //////////////////////////////////////////////////////////////////
+## Save Player vars to DB
+    //////////////////////////////////////////////////////////////////
+    // Function file for:	Arma 3
+    // Created by:			Savage
+    // Clan: 				CalaverasCMP
+    // Web : 				www.CalaverasCMP.com
+    //////////////////////////////////////////////////////////////////
+
+    // Save Profile //////////////////////////////////////////////////
+
+    // _player = _this select 1;
+    _player = player; // You
+    _player_id = getPlayerUID player; // Number of Steam ID
+    _player_name = profileName; // Name of player
+
+    _db = ["new", _player_id] call OO_INIDBI; // Call database
+    _check_db = "exists" call _db; // Check if database exists, if exists return TRUE, if not the result is FALSE
+    // systemChat format ["DataBase exists: ---%1---", _check_db]; //Debug
+
+    sleep .002; // Wait time
+
+    //============	Save Stats
+    //PLAYER
+    _write_db = ["write", [_player_name, "location", position _player]] call _db;
+    _write_db = ["write", [_player_name, "direction", getDir _player]] call _db;
+    _write_db = ["write", [_player_name, "oxygen", getOxygenRemaining _player]] call _db;
+    _write_db = ["write", [_player_name, "health", damage _player]] call _db;
+
+    //INVENTORY
+    _write_db = ["write", [_player_name, "getUnitLoadout", getUnitLoadout _player]] call _db;
+
+    sleep .002;// Wait Time
+
+    systemChat "Save Profile Complete"; // Show System Chat
+## Load player values from DB
+    //////////////////////////////////////////////////////////////////
+    // Function file for:	Arma 3
+    // Created by:			Savage
+    // Clan: 				CalaverasCMP
+    // Web : 				www.CalaverasCMP.com
+    //////////////////////////////////////////////////////////////////
+
+    // Load Profile //////////////////////////////////////////////////
+
+    // _player = _this select 1;
+    _player = player; // You
+    _player_id = getPlayerUID player; // Number of Steam ID
+    _player_name = profileName; // Name of player
+
+    _db = ["new", _player_id] call OO_INIDBI; // Call database
+    _check_db = "exists" call _db; // Check if database exists, if exists return TRUE, if not the result is FALSE
+    // systemChat format ["DataBase exists: ---%1---", _check_db]; //Debug
+
+    sleep .002; // Wait time
+
+    //============	Load Stats
+    // PLAYER
+    _read_db = ["read", [_player_name, "location"]] call _db;
+    _player setPos _read_db;
+    sleep .001;
+
+    _read_db = ["read", [_player_name, "direction"]] call _db;
+    _player setDir _read_db;
+    sleep .001;
+
+    _read_db = ["read", [_player_name, "health"]] call _db;
+    _player setDamage _read_db;
+    sleep .001;
+
+    _read_db = ["read", [_player_name, "oxygen"]] call _db;
+    _player setOxygenRemaining _read_db;
+    sleep .001;
+
+    // INVENTORY
+    _read_db = ["read", [_player_name, "getUnitLoadout"]] call _db;
+    _player setUnitLoadout _read_db;
+    sleep .001;
+
+    systemChat "Load Profile Complete";
