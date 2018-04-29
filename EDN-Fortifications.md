@@ -1,7 +1,7 @@
 ## Blueprints Array
 Override in init when game starts.
 
-        edn_fortification_array = [
+    edn_fortification_array = [
       ["Walls",
         ["Land_BagFence_Long_F",
           [
