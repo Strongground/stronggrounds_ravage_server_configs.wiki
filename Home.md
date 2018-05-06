@@ -5,7 +5,7 @@ Welcome to the stronggrounds_ravage_server_configs wiki!
 * [Ravage Items classnames](https://github.com/Strongground/stronggrounds_ravage_server_configs/wiki/Ravage-Items-classnames)
 
 ## EDN Fortifications
-* [Blueprint Array Override](https://github.com/Strongground/stronggrounds_ravage_server_configs/wiki/EDN-Fortifications)
+* [Blueprint Array Override](https://github.com/Strongground/stronggrounds_ravage_server_configs/wiki/Blueprint-Array-Override)
 
 ## General Scripts'n Stuff
 * [Custom script for loot placement](https://github.com/Strongground/stronggrounds_ravage_server_configs/wiki/Non-Ravage-custom-script-for-loot-placement)
