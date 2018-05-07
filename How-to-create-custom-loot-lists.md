@@ -190,3 +190,48 @@ This is the script added in the ROADS init for example:
       "RH_eotexps3",
       "RH_eotexps3_tan",
       "ibexsmg_ej"];
+
+## Loot List Population
+### as described by halek himself
+    // Wait until Ravage gearlist is initialized
+    waitUntil {!isNil "rvg_gearlist"};
+
+    // Clear the standard loot lists
+    rvg_weapons = [];
+    rvg_headGears = [];
+    rvg_backpacks = [];
+    rvg_vests = [];
+    rvg_goggles = [];
+    rvg_uniforms_lv0 = [];
+    rvg_uniforms_lv1 = [];
+
+    // Populate the loot lists
+    {
+      _tmpHandle = rvg_weapons pushBack _x;
+    } forEach ["Trixie_CZ550","hlc_rifle_awcovert","SG553","kio_l85a2_ris_ng","WR5_M14_WDL_RAIL_C","C1987_MP7_wcam","prpl_benelli_14_pgs_rail","hgun_mas_m9_F","RH_Deagles","hgun_mas_acp_F","RH_python","RH_m9c","RH_mp412","RH_kimber","RH_p226s","hlc_rifle_M1903A1_unertl","hlc_rifle_auga2_t","hlc_rifle_akm_MTK","wc_us_lmg_m1918","prifle_SA_Mosin","prifle_SA_Mosin","arifle_mas_saiga","prifle_SA_MP153_Tactical","arifle_mas_lee","arifle_mas_lee","hlc_smg_mp5a3","arifle_mas_ppsh","wc_gr_rifle_kar98","wc_gr_rifle_kar98","wc_gr_smg_mp40","hlc_rifle_psg1"];
+
+    {
+      _tmpHandle = rvg_headGears pushBack _x;
+    } forEach ["H_Bandanna_gry","H_Bandanna_surfer_blk","H_Bandanna_camo","H_Cap_red","H_Cap_police","H_Cap_press","H_Cap_blu","H_Cap_grn_BI","rds_police_cap","H_mas_rus_beanie_Ow","H_mas_rus_beanie_O","H_mas_rus_HelmetCrew_B","H_mas_rus_helmet_ops_sf_gog_b","H_ShemagOpen_tan","H_ShemagOpen_khk","TRYK_Kio_Balaclava","TRYK_H_Bandana_wig_g","TRYK_H_Bandana_wig","TRYK_H_ghillie_over","TRYK_H_ghillie_over_green","rds_Woodlander_cap2","rds_Woodlander_cap1","TRYK_H_woolhat_cu"];
+
+    {
+      _tmpHandle = rvg_backpacks pushBack _x;
+    } forEach ["B_AssaultPack_mcamo","B_Carryall_oucamo","B_Kitbag_cbr","B_mas_m_Bergen_al","B_mas_m_Bergen_us_m","B_mas_m_Bergen_acr_c","B_mas_m_Bergen_rpg_b","TRYK_B_AssaultPack_Type2camo","TRYK_B_AssaultPack_UCP","TRYK_B_Carryall_JSDF","TRYK_B_FieldPack_Wood","TRYK_B_Medbag","TRYK_B_Medbag_ucp","B_mas_rus_m_Bergen_rust"];
+
+    {
+      _tmpHandle = rvg_vests pushBack _x;
+    } forEach ["V_HarnessO_brn","V_Rangemaster_belt","V_BandollierB_cbr","V_Press_F","TRYK_V_harnes_od_L","TRYK_V_PlateCarrier_ACU","TRYK_V_PlateCarrier_wood_L","TRYK_V_TacVest_coyo","V_mas_rus_sov_belt","V_PlateCarrier_Kerry","V_I_G_resistanceLeader_F","V_HarnessOGL_gry"];
+
+    {
+      _tmpHandle = rvg_goggles pushBack _x;
+    } forEach ["L_Shemagh_Tan","PU_shemagh_Tan","PU_shemagh_White","PU_shemagh_GryO","G_mas_wpn_bala_gog_b","G_Bandanna_aviator","G_Bandanna_beast","G_Bandanna_khk","G_Bandanna_sport","G_mas_wpn_gasmask","Mask_M50","Mask_M40_OD","G_Shades_Green","G_mas_wpn_shemag_mask","G_Sport_Greenblack","TRYK_kio_balaclavas","TRYK_SpsetG_Glasses","G_mas_wpn_wrap_gog","G_mas_wpn_wrap_mask_t"];
+
+    {
+      _tmpHandle = rvg_uniforms_lv1 pushBack _x;
+    } forEach ["TRYK_shirts_TAN_PAD_BLU3","TRYK_shirts_DENIM_od","TRYK_shirts_OD_PAD_RED2","TRYK_U_B_Denim_T_BK","TRYK_U_B_Denim_T_BG_WH","TRYK_T_camo_Desert_marpat","TRYK_T_TAN_PAD","TRYK_U_pad_j_blk","TRYK_U_denim_jersey_blu","TRYK_U_nohoodPcu_gry","TRYK_U_denim_hood_3c","TRYK_U_hood_mc","TRYK_shirts_PAD_YEL","TRYK_shirts_DENIM_RED2","TRYK_shirts_DENIM_R","TRYK_shirts_DENIM_od","TRYK_shirts_DENIM_BWH","TRYK_shirts_DENIM_BL","TRYK_U_B_PCUGs_OD_R","TRYK_U_B_PCUGs_gry_R","TRYK_U_B_PCUHs","TRYK_U_Bts_Wood_PCUs","TRYK_U_B_MARPAT_WOOD_CombatUniformTshirt","TRYK_U_B_fleece","TRYK_U_B_ODTAN_Tshirt","TRYK_U_B_ARO1_GRY_R_CombatUniform","TRYK_U_B_ACUTshirt","U_mas_rus_O_Gorka_uniform_l","U_FRITH_RUIN_TSH_wht_stk","U_FRITH_RUIN_offgrn","U_FRITH_RUIN_SDR_snip_crow","U_FRITH_RUIN_SDR_Tshirt_wht_zap","U_FRITH_RUIN_SDR_Tshirt_cry","U_FRITH_RUIN_sdr_fabtan_rs","U_FRITH_RUIN_sdr_fabmtp_rs","U_FRITH_RUIN_sdr_fab_rs"];
+
+    {
+      _tmpHandle = rvg_uniforms_lv0 pushBack _x;
+    } forEach ["TRYK_shirts_TAN_PAD_BLU3","TRYK_shirts_DENIM_od","TRYK_shirts_OD_PAD_RED2","TRYK_U_B_Denim_T_BK","TRYK_U_B_Denim_T_BG_WH","TRYK_T_camo_Desert_marpat","TRYK_T_TAN_PAD","TRYK_U_pad_j_blk","TRYK_U_denim_jersey_blu","TRYK_U_nohoodPcu_gry","TRYK_U_denim_hood_3c","TRYK_U_hood_mc","TRYK_shirts_PAD_YEL","TRYK_shirts_DENIM_RED2","TRYK_shirts_DENIM_R","TRYK_shirts_DENIM_od","TRYK_shirts_DENIM_BWH","TRYK_shirts_DENIM_BL","TRYK_U_B_PCUGs_OD_R","TRYK_U_B_PCUGs_gry_R","TRYK_U_B_PCUHs","TRYK_U_Bts_Wood_PCUs","TRYK_U_B_MARPAT_WOOD_CombatUniformTshirt","TRYK_U_B_fleece","TRYK_U_B_ODTAN_Tshirt","TRYK_U_B_ARO1_GRY_R_CombatUniform","TRYK_U_B_ACUTshirt","U_mas_rus_O_Gorka_uniform_l","U_FRITH_RUIN_TSH_wht_stk","U_FRITH_RUIN_offgrn","U_FRITH_RUIN_SDR_snip_crow","U_FRITH_RUIN_SDR_Tshirt_wht_zap","U_FRITH_RUIN_SDR_Tshirt_cry","U_FRITH_RUIN_sdr_fabtan_rs","U_FRITH_RUIN_sdr_fabmtp_rs","U_FRITH_RUIN_sdr_fab_rs"];
+    // Remove temporary handle for performance reasons
+    _tmpHandle = nil
