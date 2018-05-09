@@ -13,6 +13,8 @@ Hier eine Idee, wie man die BIS-Ziegen und Schafe oder auch die Kühe aus der Wa
 `condition: player distance2D kuh_1 <= 5;
 onActivation:player addItemToUniform "herl_dri_milk";`
 
+3)MUUUH!!! Da kommt wieder der Melker mit den kalten Händen! xD
+
 Ist natürlich noch verbesserungswürdig; leider konnte ich mit isKindof + classname der Kühe den code nicht auslösen. Hast du ne Idee, wie man solche Ambient Animals abfragt?
 
 
