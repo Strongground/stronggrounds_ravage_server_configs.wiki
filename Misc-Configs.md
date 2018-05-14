@@ -2,7 +2,9 @@
 Contains RDS Civilian Pack vehicles and some vanilla ones.
     ``["RDS_Gaz24_Civ_03","RDS_Gaz24_Civ_02","RDS_Gaz24_Civ_01","RDS_Golf4_Civ_01","RDS_Ikarus_Civ_01","RDS_Ikarus_Civ_02","RDS_S1203_Civ_01","RDS_S1203_Civ_02","RDS_Octavia_Civ_01","RDS_Lada_Civ_01","RDS_Lada_Civ_02","RDS_Lada_Civ_03","RDS_Lada_Civ_04","RDS_Lada_Civ_05","C_Offroad_01_F","C_Truck_02_covered_F","C_Truck_02_transport_F","C_Hatchback_01_F","C_SUV_01_F","C_Truck_02_fuel_F","C_Van_01_transport_F","C_Van_01_box_F","C_Van_01_fuel_F","C_Offroad_02_unarmed_F","C_Van_02_transport_F","C_Van_02_vehicle_F"]``
 
-## Custom Weapons Pool "Deutsches Waffengesetz" - This is meant to represent what kind of guns people in a country with restrictive gun ownership laws like Germany could access during the first days of an Apocalypse, i.e. what they have legally available in their home or in their gun club. Modset is RHS+IFA3+WARFARETHAI+BWMOD 
+## Custom Weapons Pool "Deutsches Waffengesetz" 
+
+This is meant to represent what kind of guns people in a country with restrictive gun ownership laws like Germany could access during the first days of an Apocalypse, i.e. what they have legally available in their home or in their gun club. Modset is RHS+IFA3+WARFARETHAI+BWMOD 
 
 `
 "rhs_weap_m38","hgun_ACPC2_F","rhs_weap_XM2010","hgun_Rook40_F",
