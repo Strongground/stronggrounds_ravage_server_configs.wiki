@@ -42,10 +42,10 @@ If the resource has been depleted (a.k.a "edn_resource_amount" == 0), multiple c
 - d) The resource objects reference is appended to an array "edn_resource_check_respawn".
 
 The aforementioned array is periodically checked (low latency, something like every 10 seconds). For each element, the delta between current time and "edn_resource_emptied_timestamp" is calculated. If this delta is >= "edn_resource_respawn_delay", some operations are done:
-a) The objects simulation status is set to "true" (if applicable)
-b) The objects position on the z-axis (height over ground) is set to ground level.
-c) The resource objects reference in "edn_resource_check_respawn" is removed.
-d) "edn_resource_amount" is set to "edn_resource_capacity".
+- a) The objects simulation status is set to "true" (if applicable)
+- b) The objects position on the z-axis (height over ground) is set to ground level.
+- c) The resource objects reference in "edn_resource_check_respawn" is removed.
+- d) "edn_resource_amount" is set to "edn_resource_capacity".
 
 ### Visual display of resources on vehicle
 
