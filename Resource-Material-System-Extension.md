@@ -29,17 +29,17 @@ Every few seconds, a check is performed if a suitable vehicle is nearby one of t
 If this evaluation results in a vehicle, "addAction" is called on the iterated resource object to add a "load resource into vehicle" action. This action starts a chain of events and possibilities:
 
 Once a second, the following happens:
-a) "edn_resource_amount" of the resource object is reduced by 1. Maybe the player will be locked in some animation while this is happening.
-b) The vehicles inventory receives 1 EDN Fortification build material, according to the "edn_resource_type" of the resource object.
-c) Until player aborts the operation, the inventory of the vehicle is full or "edn_resource_amount" of the resource object is "0", this continues.
+- a) "edn_resource_amount" of the resource object is reduced by 1. Maybe the player will be locked in some animation while this is happening.
+- b) The vehicles inventory receives 1 EDN Fortification build material, according to the "edn_resource_type" of the resource object.
+- c) Until player aborts the operation, the inventory of the vehicle is full or "edn_resource_amount" of the resource object is "0", this continues.
 
-If the player aborts the operation, he can immediately resume, since all preconditions are still met.
-If the vehicles inventory is full, the addAction condition has turned false, since the vehicle no longer satisfies the conditions described above. The addAction is removed.
-If the resource has been depleted (a.k.a "edn_resource_amount" == 0), multiple complex things are done:
-a) "edn_resource_emptied_timestamp" is set to the current time (in seconds resolution, if possible).
-b) The objects simulation status is set to "false" (if applicable)
-c) The objects position on the z-axis (height over ground) is set to -100m to make it appear invisible, but not let it fall into oblivion either.
-d) The resource objects reference is appended to an array "edn_resource_check_respawn".
+If the player aborts the operation, he can immediately resume, since all preconditions are still met.  
+If the vehicles inventory is full, the addAction condition has turned false, since the vehicle no longer satisfies the conditions described above. The addAction is removed.  
+If the resource has been depleted (a.k.a "edn_resource_amount" == 0), multiple complex things are done:  
+- a) "edn_resource_emptied_timestamp" is set to the current time (in seconds resolution, if possible).
+- b) The objects simulation status is set to "false" (if applicable)
+- c) The objects position on the z-axis (height over ground) is set to -100m to make it appear invisible, but not let it fall into oblivion either.
+- d) The resource objects reference is appended to an array "edn_resource_check_respawn".
 
 The aforementioned array is periodically checked (low latency, something like every 10 seconds). For each element, the delta between current time and "edn_resource_emptied_timestamp" is calculated. If this delta is >= "edn_resource_respawn_delay", some operations are done:
 a) The objects simulation status is set to "true" (if applicable)
