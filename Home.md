@@ -7,6 +7,7 @@ Welcome to the stronggrounds_ravage_server_configs wiki!
 ## EDN Fortifications
 * [Blueprint Array Override](https://github.com/Strongground/stronggrounds_ravage_server_configs/wiki/Blueprint-Array-Override)
 * [Configs & Snippets](https://github.com/Strongground/stronggrounds_ravage_server_configs/wiki/Configs-&-Snippets)
+* [Resource Material System Extension] (https://github.com/Strongground/stronggrounds_ravage_server_configs/wiki/Resource-Material-System-Extension)
 
 ## General Scripts'n Stuff
 * [Misc Configurations](https://github.com/Strongground/stronggrounds_ravage_server_configs/wiki/Misc-Configs)
