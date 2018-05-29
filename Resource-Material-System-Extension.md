@@ -1,12 +1,12 @@
 ## Editor preconditions
 In editor, place static objects that should resemble resource material stacks ingame. These objects need some variables added to them in order to be handled by the script:
 
-    this setVariable ["edn_is_resource", true, true]
-    this setVariable ["edn_resource_type", "edn_Cinderblock", true] (for example)
-    this setVariable ["edn_resource_capacity", 30, true] (for example)
-    this setVariable ["edn_resource_amount", 30, true] (for example)
-    this setVariable ["edn_resource_respawn_delay", 1800, true] (for example)
-    this setVariable ["edn_resource_emptied_timestamp", "", true]
+    this setVariable ["edn_isResource", true, true];
+    this setVariable ["edn_resourceType", "edn_Cinderblock", true];
+    this setVariable ["edn_resourceAmount", 20, true];
+    this setVariable ["edn_resource_capacity", 20, true];
+    this setVariable ["edn_resource_respawn_delay", 60, true];
+    this setVariable ["edn_resource_emptied_timestamp", "", true];
 
 ## Inside the script
 
