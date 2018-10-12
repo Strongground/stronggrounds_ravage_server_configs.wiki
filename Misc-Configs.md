@@ -22,3 +22,21 @@ This is meant to represent what kind of guns people in a country with restrictiv
 "LIB_M44","LIB_P38","Pstl11x23_Revolver","LIB_SVT_40",
 "LIB_WaltherPPK","BWA3_P8","Pstl9x19_P99","Pstl9x19_FNGP35",
 "LIB_M9130","LIB_M1895","LIB_M9130PU","LIB_M1896"`
+
+##Catch Fish 
+
+Needs HEROS Survive for the fish and the wire items.
+
+`THIS IS A FISHING SCRIPT EXECUTED FROM A TRIGGER OVER DESIRED WATER SURFACE:
+
+CONDITION:
+
+Any Player Present (repeatable)
+
+this && "herl_ma_wire" in items player;
+
+ON ACTIVATION:
+
+player addItem "herl_eat_Fish";"PETRI HEIL!" HintC ["Du hast einen Fisch an Land gezogen!"];
+
+MORE BELIEVABLE WITH TIMEOUT!!!`  
