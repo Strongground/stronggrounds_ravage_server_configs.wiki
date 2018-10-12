@@ -6,7 +6,7 @@ Contains RDS Civilian Pack vehicles and some vanilla ones.
 
 This is meant to represent what kind of guns people in a country with restrictive gun ownership laws like Germany could access during the first days of an Apocalypse, i.e. what they have legally available in their home or in their gun club. Modset is RHS+IFA3+WARFARETHAI+BWMOD 
 
-`
+``
 "rhs_weap_m38","hgun_ACPC2_F","rhs_weap_XM2010","hgun_Rook40_F",
 "Bolt792x57_CZ550","rhsusf_weap_m1911a1","rhs_weap_m40a5","hgun_Pistol_heavy_02_F",
 "Shotgun12Ga_SPAS12","rhsusf_weap_m9","rhs_weap_M590_8RD","hgun_P07_khk_F",
@@ -23,11 +23,11 @@ This is meant to represent what kind of guns people in a country with restrictiv
 "LIB_WaltherPPK","BWA3_P8","Pstl9x19_P99","Pstl9x19_FNGP35",
 "LIB_M9130","LIB_M1895","LIB_M9130PU","LIB_M1896"`
 
-##Catch Fish 
+## Catch Fish 
 
 Needs HEROS Survive for the fish and the wire items.
 
-`THIS IS A FISHING SCRIPT EXECUTED FROM A TRIGGER OVER DESIRED WATER SURFACE:
+``THIS IS A FISHING SCRIPT EXECUTED FROM A TRIGGER OVER DESIRED WATER SURFACE:
 
 CONDITION:
 
@@ -39,4 +39,4 @@ ON ACTIVATION:
 
 player addItem "herl_eat_Fish";"PETRI HEIL!" HintC ["Du hast einen Fisch an Land gezogen!"];
 
-MORE BELIEVABLE WITH TIMEOUT!!!`  
+MORE BELIEVABLE WITH TIMEOUT!!!``  
