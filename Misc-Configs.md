@@ -56,9 +56,11 @@ ON ACTIVATION:
 player addAction ["Äpfel ernten",{player addItem "herl_eat_apple"; 
  "AN APPLE A DAY KEEPS THE DOCTOR AWAY!" 
  HintC ["Dieser Apfel ist garantiert ungespritzt - da kann ich die Schale mitessen!"];},[],0,true,true,"","typeOf cursorObject isEqualTo 't_malus1s'"]; 
+
 player addAction ["Äpfel ernten",{player addItem "herl_eat_apple"; 
  "AN APPLE A DAY KEEPS THE DOCTOR AWAY!" 
  HintC ["Dieser Apfel ist garantiert ungespritzt - da kann ich die Schale mitessen!"];},[],0,true,true,"","typeOf cursorObject isEqualTo 'CUP_t_malus1s'"]; 
+
 player addAction ["Ziege melken",{player addItem "herl_dri_milk"; 
  "DIE MILCH MACHT'S!" 
  HintC ["Mmmh, Ziegenmilch - sehr reich an Mineralien, Eiweiß und Fett!"];},[],0,true,true,"","typeOf cursorObject isEqualTo 'Goat_random_F'"];
