@@ -6,7 +6,7 @@ Contains RDS Civilian Pack vehicles and some vanilla ones.
 
 This is meant to represent what kind of guns people in a country with restrictive gun ownership laws like Germany could access during the first days of an Apocalypse, i.e. what they have legally available in their home or in their gun club. Modset is RHS+IFA3+WARFARETHAI+BWMOD 
 
-``
+
 "rhs_weap_m38","hgun_ACPC2_F","rhs_weap_XM2010","hgun_Rook40_F",
 "Bolt792x57_CZ550","rhsusf_weap_m1911a1","rhs_weap_m40a5","hgun_Pistol_heavy_02_F",
 "Shotgun12Ga_SPAS12","rhsusf_weap_m9","rhs_weap_M590_8RD","hgun_P07_khk_F",
