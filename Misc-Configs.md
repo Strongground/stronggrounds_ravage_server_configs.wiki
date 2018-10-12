@@ -64,3 +64,15 @@ player addAction ["Äpfel ernten",{player addItem "herl_eat_apple";
 player addAction ["Ziege melken",{player addItem "herl_dri_milk"; 
  "DIE MILCH MACHT'S!" 
  HintC ["Mmmh, Ziegenmilch - sehr reich an Mineralien, Eiweiß und Fett!"];},[],0,true,true,"","typeOf cursorObject isEqualTo 'Goat_random_F'"];
+
+## Recruit ALL units, placed or spawned! 
+
+Makes all units recruitable by the RAVAGE code used for making the BLUFOR survivors recruitable
+
+``["man", "init", {
+
+    _unit addAction ["Recruit Unit", "\ravage\actions\recruit.sqf",[_unit], 1, false, true, "", "alive _target && {group _target != group _this}"];
+
+   _unit addAction ["Dismiss Unit", "\ravage\actions\dismiss.sqf",[_unit], 1, false, true, "", "alive _target && {group _target == group _this}"];
+
+}, true, [], true] call CBA_fnc_addClassEventHandler;``
