@@ -69,12 +69,12 @@ player addAction ["Ziege melken",{player addItem "herl_dri_milk";
 
 Makes all units recruitable by the RAVAGE code used for making the BLUFOR survivors recruitable. Create an .sqf with this code 
 
-`["man", "init", {
+["man", "init", {
 
     _unit addAction ["Recruit Unit", "\ravage\actions\recruit.sqf",[_unit], 1, false, true, "", "alive _target && {group _target != group _this}"];
 
    _unit addAction ["Dismiss Unit", "\ravage\actions\dismiss.sqf",[_unit], 1, false, true, "", "alive _target && {group _target == group _this}"];
 
-}, true, [], true] call CBA_fnc_addClassEventHandler;`
+}, true, [], true] call CBA_fnc_addClassEventHandler;
 
 and call it with execVM from the init.sqf
